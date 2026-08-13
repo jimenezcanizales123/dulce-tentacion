@@ -1,0 +1,522 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Panadería y Pastelería Artesanal Dulce Tentación 1102. Catálogo digital completo con panes de masa madre, tortas, repostería y pedidos directos por WhatsApp.">
+  <title>DULCE TENTACION</title>
+  
+  <!-- FontAwesome Iconos -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <!-- Hoja de Estilos -->
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- Barra de Anuncio Superior -->
+  <div class="top-bar">
+    🥐 ¡Pan fresco recién horneado todos los días! Pedidos al instante vía <strong>WhatsApp</strong> (domicilios solo para tiendas) 🥖
+  </div>
+
+  <!-- Header y Navegación principal -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#" class="brand-logo">
+        <div class="logo-icon">
+          <i class="fa-solid fa-wheat-awn"></i>
+        </div>
+        <div class="brand-text">
+          <h1>DULCE TENTACION</h1>
+        </div>
+      </a>
+
+      <nav class="nav-menu">
+        <a href="#inicio" class="nav-link active">Inicio</a>
+        <a href="#nosotros" class="nav-link">Nosotros</a>
+        <a href="#equipo" class="nav-link">Equipo de Trabajo</a>
+        <a href="#justificacion" class="nav-link">¿Por qué Digital?</a>
+
+        <!-- Menú Desplegable: Pan -->
+        <div class="nav-dropdown">
+          <button class="nav-link dropdown-toggle" id="menu-pan-btn">
+            Pan <i class="fa-solid fa-chevron-down" style="font-size:0.75rem;margin-left:4px;"></i>
+          </button>
+          <div class="dropdown-menu" id="dropdown-pan">
+            <a href="#catalogo" class="dropdown-item" data-filter="panes">🥖 Pan Fresco</a>
+            <a href="#catalogo" class="dropdown-item" data-filter="reposteria">🍰 Repostería</a>
+          </div>
+        </div>
+
+        <a href="#catalogo" class="nav-link">Catálogo de Productos</a>
+        <a href="#contacto" class="nav-link">Contacto & Horarios</a>
+      </nav>
+
+      <div class="header-actions">
+
+        <button class="cart-trigger" id="cart-trigger" aria-label="Ver Carrito de Compras">
+          <i class="fa-solid fa-basket-shopping" style="color: var(--primary);"></i>
+          <span>Mi Pedido</span>
+          <span class="cart-badge" id="cart-badge">0</span>
+        </button>
+
+        <button class="mobile-toggle" aria-label="Abrir Menú Móvil">
+          <i class="fa-solid fa-bars"></i>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Sección Hero / Portada -->
+  <section class="hero-section" id="inicio">
+    <div class="container hero-grid">
+      <div class="hero-content">
+        <div class="badge-tag">
+          <i class="fa-solid fa-star"></i> El Sabor Artesanal que Enamora
+        </div>
+        <h2 class="hero-title">Panadería & Pastelería <span>Dulce Tentación</span></h2>
+        <p class="hero-subtitle">
+          Descubre el aroma y la frescura de nuestros panes artesanales, tortas personalizadas y repostería fina. Horneados diariamente con ingredientes de primera calidad.
+        </p>
+
+        <div class="hero-actions">
+          <a href="#catalogo" class="btn-primary">
+            <i class="fa-solid fa-store"></i> Explorar Catálogo
+          </a>
+          <a href="https://wa.me/573214620314" target="_blank" class="btn-secondary">
+            <i class="fa-brands fa-whatsapp" style="color: #25d366;"></i> Contactar por WhatsApp
+          </a>
+        </div>
+
+        <div class="hero-features">
+          <div class="feature-item">
+            <i class="fa-solid fa-circle-check"></i>
+            <span>100% Artesanal</span>
+          </div>
+          <div class="feature-item">
+            <i class="fa-solid fa-truck-fast"></i>
+            <span>domicilios solo para tiendas</span>
+          </div>
+          <div class="feature-item">
+            <i class="fa-solid fa-fire-burner"></i>
+            <span>Horneado Diario</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-gallery-wrapper">
+        <div class="hero-image-card">
+          <img src="imagenes/torta_stitch.jpg" alt="Torta Personalizada Stitch - Dulce Tentación 1102" onerror="this.src='https://images.unsplash.com/photo-1509440159596-0249088772ff?w=600&q=80'">
+          <div class="floating-badge">
+            <div class="badge-icon">
+              <i class="fa-solid fa-award"></i>
+            </div>
+            <div class="badge-text">
+              <strong>Calidad Garantizada</strong>
+               <span>Torta Personalizada Artesanal</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Sección Nosotros / Nuestra Historia y Pilares -->
+  <section class="about-section" id="nosotros">
+    <div class="container">
+      <div class="about-grid">
+        <div class="about-image-wrapper">
+          <div class="about-image-card">
+            <img src="imagenes/torta_fresita.jpg" alt="Torta Rosita Fresita" onerror="this.src='https://images.unsplash.com/photo-1509440159596-0249088772ff?w=600&q=80'">
+            <div class="about-badge">
+              <i class="fa-solid fa-heart-pulse"></i>
+              <span>Elaborado con Pasión</span>
+            </div>
+          </div>
+          
+          <div class="about-stats-grid">
+            <div class="stat-card">
+              <div class="stat-icon"><i class="fa-solid fa-wheat-awn"></i></div>
+              <div class="stat-number">100%</div>
+              <div class="stat-label">Artesanal</div>
+            </div>
+            <div class="stat-card">
+              <div class="stat-icon"><i class="fa-solid fa-clock"></i></div>
+              <div class="stat-number">6:00 AM</div>
+              <div class="stat-label">Horneado Diario</div>
+            </div>
+            <div class="stat-card">
+              <div class="stat-icon"><i class="fa-solid fa-face-smile"></i></div>
+              <div class="stat-number">+1000</div>
+              <div class="stat-label">Clientes Felices</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="about-content">
+          <div class="section-tag">
+            <i class="fa-solid fa-store"></i> Nuestra Esencia & Tradición
+          </div>
+          <h2 class="about-title">Conoce la historia detrás de <span>Dulce Tentación</span></h2>
+          <p class="about-lead">
+            Somos una panadería y pastelería artesanal nacida de la pasión por el sabor auténtico, el aroma del pan recién horneado y la calidez de atender a nuestra comunidad con amor en cada detalle.
+          </p>
+          <p class="about-text">
+            Cada madrugada encendemos nuestros hornos en la <strong>Urbanización San Jacinto</strong> para preparar productos elaborados con recetas tradicionales, ingredientes frescos de primera calidad y sin preservantes artificiales. Nos dedicamos a hacer de cada bocado una experiencia memorable.
+          </p>
+
+          <div class="about-pillars">
+            <div class="pillar-card">
+              <div class="pillar-icon"><i class="fa-solid fa-bullseye"></i></div>
+              <div class="pillar-info">
+                <h4>Nuestra Misión</h4>
+                <p>La misión con la panadería "Dulce Tentación" es ofrecer productos frescos, deliciosos y preparados con dedicación, brindando siempre una atención amable y respetuosa. Quiero que sea un lugar acogedor donde las personas puedan disfrutar de pan y postres de calidad, creando momentos especiales en familia. Además, busco demostrar que con esfuerzo y compromiso se puede desarrollar un negocio exitoso.</p>
+              </div>
+            </div>
+
+            <div class="pillar-card">
+              <div class="pillar-icon"><i class="fa-solid fa-eye"></i></div>
+              <div class="pillar-info">
+                <h4>Nuestra Visión</h4>
+                <p>La visión es que "Dulce Tentación" sea reconocida en el futuro como una panadería destacada por su calidad, variedad y buen servicio. Aspiro a que el negocio crezca, genere empleo y se convierta en un ejemplo de emprendimiento, demostrando que con responsabilidad, creatividad y pasión se pueden alcanzar grandes metas.</p>
+              </div>
+            </div>
+
+            <div class="pillar-card">
+              <div class="pillar-icon"><i class="fa-solid fa-gem"></i></div>
+              <div class="pillar-info">
+                <h4>Nuestros Valores</h4>
+                <p>Frescura garantizada, honestidad en los ingredientes, trabajo hecho con pasión y compromiso absoluto con la satisfacción de cada cliente.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Sección Equipo de Trabajo -->
+  <section class="team-section" id="equipo">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-subtitle">Manos Artesanales</span>
+        <h2 class="section-title">Nuestro Equipo de Trabajo</h2>
+
+      </div>
+
+      <div class="team-grid">
+        <!-- Miembro 1 -->
+        <div class="team-card">
+          <div class="team-avatar-wrapper">
+            <div class="team-avatar team-avatar-female">
+              <img src="imagenes/karen.jpg" alt="karen jimenez" style="width:100%;aspect-ratio:1/1;object-fit:cover;border-radius:50%;"/>
+            </div>
+            <span class="team-role-tag">Líder</span>
+          </div>
+          <div class="team-info">
+            <h3 class="team-name">karen jimenez</h3>
+            <span class="team-specialty">👑 Líder</span>
+            <p class="team-bio">
+              Líder del proyecto.
+            </p>
+            <div class="team-badges">
+              <span class="mini-badge"><i class="fa-solid fa-crown"></i> Liderazgo</span>
+              <span class="mini-badge"><i class="fa-solid fa-star"></i> Coordinación</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Miembro 2 -->
+        <div class="team-card">
+          <div class="team-avatar-wrapper">
+            <div class="team-avatar team-avatar-female">
+              <img src="imagenes/sofia_abril.jpg" alt="sofia abril" style="width:100%;aspect-ratio:1/1;object-fit:cover;border-radius:50%;"/>
+            </div>
+            <span class="team-role-tag">Comunicación</span>
+          </div>
+          <div class="team-info">
+            <h3 class="team-name">sofia abril</h3>
+            <span class="team-specialty">📢 Comunicadora y Documentadora</span>
+            <p class="team-bio">
+              Comunicadora y documentadora.
+            </p>
+            <div class="team-badges">
+              <span class="mini-badge"><i class="fa-solid fa-bullhorn"></i> Comunicación</span>
+              <span class="mini-badge"><i class="fa-solid fa-file-lines"></i> Documentación</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Miembro 3 -->
+        <div class="team-card">
+          <div class="team-avatar-wrapper">
+            <div class="team-avatar">
+              <img src="imagenes/danna.jpg" alt="danna arias" style="width:100%;aspect-ratio:1/1;object-fit:cover;border-radius:50%;"/>
+            </div>
+            <span class="team-role-tag">Diseño</span>
+          </div>
+          <div class="team-info">
+            <h3 class="team-name">danna arias</h3>
+            <span class="team-specialty">🎨 Diseñadora UX y Diseñadora UI</span>
+            <p class="team-bio">
+              Diseñadora UX y Diseñadora UI.
+            </p>
+            <div class="team-badges">
+              <span class="mini-badge"><i class="fa-solid fa-palette"></i> Diseño UX</span>
+              <span class="mini-badge"><i class="fa-solid fa-pen-nib"></i> Diseño UI</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Miembro 4 -->
+        <div class="team-card">
+          <div class="team-avatar-wrapper">
+            <div class="team-avatar">
+              <img src="imagenes/felipe.jpg" alt="felipe gamez" style="width:100%;aspect-ratio:1/1;object-fit:cover;border-radius:50%;"/>
+            </div>
+            <span class="team-role-tag">Desarrollo</span>
+          </div>
+          <div class="team-info">
+            <h3 class="team-name">felipe gamez</h3>
+            <span class="team-specialty">💻 Desarrollador, Programador y Test</span>
+            <p class="team-bio">
+              Desarrollador, programador y test.
+            </p>
+            <div class="team-badges">
+              <span class="mini-badge"><i class="fa-solid fa-code"></i> Programación</span>
+              <span class="mini-badge"><i class="fa-solid fa-vial"></i> Testing</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Sección de Justificación del Proyecto Digital -->
+  <section class="justification-section" id="justificacion">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-subtitle">Transformación Digital</span>
+        <h2 class="section-title">¿Por qué un Catálogo Digital para nuestra Panadería?</h2>
+        <p class="section-description">
+          La plataforma web centraliza nuestros productos de panadería para brindarte una experiencia más rápida, transparente y accesible desde cualquier lugar.
+        </p>
+      </div>
+
+      <div class="justification-grid">
+        <div class="justification-card">
+          <div class="card-icon">
+            <i class="fa-solid fa-mobile-screen-button"></i>
+          </div>
+          <h3>Acceso Fácil e Inmediato</h3>
+          <p>
+            Permite a nuestros clientes explorar todo el menú de productos, precios e ingredientes detallados en cualquier momento y desde cualquier dispositivo sin desplazamientos.
+          </p>
+        </div>
+
+        <div class="justification-card">
+          <div class="card-icon">
+            <i class="fa-solid fa-layer-group"></i>
+          </div>
+          <h3>Organización Centralizada</h3>
+          <p>
+            Reúne en un solo lugar nuestros panes tradicionales, especialidades en repostería y tortas de ocasión con fotografías reales de cada producto ofertado.
+          </p>
+        </div>
+
+        <div class="justification-card">
+          <div class="card-icon">
+            <i class="fa-brands fa-whatsapp"></i>
+          </div>
+          <h3>Pedidos Rápidos por WhatsApp</h3>
+          <p>
+            Optimiza tu tiempo agregando tus productos al carrito interactivo para enviar tu pedido listo y calculado directamente a nuestro WhatsApp oficial.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Sección Catálogo de Productos -->
+  <section class="catalog-section" id="catalogo">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-subtitle">Menú Delicioso</span>
+        <h2 class="section-title">Nuestros Productos Ofertados</h2>
+        <p class="section-description">Explora nuestra amplia variedad de panadería y repostería horneada con dedicación.</p>
+      </div>
+
+      <!-- Barra de herramientas: Búsqueda, Categorías y Orden -->
+      <div class="catalog-toolbar">
+        <div class="search-box">
+          <i class="fa-solid fa-magnifying-glass"></i>
+          <input type="text" id="search-input" class="search-input" placeholder="Buscar pan de queso, croissant, tortas...">
+        </div>
+
+        <div class="category-pills">
+          <button class="pill-btn active" data-category="all">Todos</button>
+          <button class="pill-btn" data-category="panes">🥖 Pan Fresco</button>
+          <button class="pill-btn" data-category="reposteria">🍰 Repostería</button>
+        </div>
+
+        <div class="sort-dropdown">
+          <select id="sort-select" aria-label="Ordenar productos">
+            <option value="default">Ordenar por: Destacados</option>
+            <option value="price-low">Precio: Menor a Mayor</option>
+            <option value="price-high">Precio: Mayor a Menor</option>
+            <option value="rating">Mejor Valorados ⭐</option>
+          </select>
+        </div>
+      </div>
+
+      <!-- Grid de Productos -->
+      <div class="products-grid" id="products-grid">
+      </div>
+    </div>
+  </section>
+
+  <!-- Sección Ubicación & Mapa en Tiempo Real -->
+  <section class="container" style="margin-bottom: 70px;" id="ubicacion">
+    <div class="section-header" style="text-align: center; margin-bottom: 24px;">
+      <span class="section-subtitle">Encuéntranos Fácilmente</span>
+      <h2 class="section-title">Nuestra Ubicación en Tiempo Real</h2>
+      <p class="section-description">Visítanos en nuestra tienda física en Urbanización San Jacinto Diagonal 2b 5-45.</p>
+    </div>
+    
+    <div style="border-radius: var(--radius-lg); overflow: hidden; box-shadow: var(--shadow-md); border: 2px solid var(--border-light); position: relative; height: 420px; background: #e2e8f0;">
+      <iframe 
+        title="Ubicación Dulce Tentación"
+        width="100%" 
+        height="100%" 
+        style="border:0;" 
+        loading="lazy" 
+        allowfullscreen 
+        referrerpolicy="no-referrer-when-downgrade" 
+        src="https://maps.google.com/maps?q=Urbanización%20San%20Jacinto%20Diagonal%202b%205-45&t=&z=16&ie=UTF8&iwloc=&output=embed">
+      </iframe>
+    </div>
+  </section>
+
+  <!-- Pie de Página (Footer) -->
+  <footer class="site-footer" id="contacto">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <h2>DULCE TENTACION</h2>
+          <p>
+            Panadería y Pastelería Artesanal dedicada a ofrecer productos frescos, elaborados con recetas tradicionales e ingredientes seleccionados con amor.
+          </p>
+
+        </div>
+
+        <div>
+          <h4 class="footer-title">Enlaces Rápidos</h4>
+          <ul class="footer-links">
+            <li><a href="#inicio">Inicio</a></li>
+            <li><a href="#nosotros">Nosotros</a></li>
+            <li><a href="#equipo">Equipo de Trabajo</a></li>
+            <li><a href="#justificacion">¿Por qué Digital?</a></li>
+            <li><a href="#catalogo">Catálogo Completo</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4 class="footer-title">Categorías</h4>
+          <ul class="footer-links">
+            <li><a href="#catalogo">Pan Fresco</a></li>
+            <li><a href="#catalogo">Repostería & Galletas</a></li>
+          </ul>
+        </div>
+
+        <div class="contact-info">
+          <h4 class="footer-title">Contacto & Horarios</h4>
+          <p><i class="fa-solid fa-location-dot" style="color: var(--primary);"></i> Urbanización San Jacinto Diagonal 2b 5-45</p>
+          <p><i class="fa-solid fa-phone" style="color: var(--primary);"></i> +57 321 462 0314</p>
+          <p><i class="fa-brands fa-instagram" style="color: var(--primary);"></i> @dulcetentacion1413</p>
+          <p><i class="fa-brands fa-facebook" style="color: var(--primary);"></i> Dulce Tentación</p>
+          <p><i class="fa-solid fa-clock" style="color: var(--primary);"></i> Lunes a Domingo de 6:00am a 9:00pm</p>
+          <p><i class="fa-solid fa-envelope" style="color: var(--primary);"></i> tentaciond084@gmail.com</p>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; 2026 DULCE TENTACION. Todos los derechos reservados.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Modal de Detalle de Producto -->
+  <div class="modal-overlay" id="product-modal">
+    <div class="modal-card">
+      <button class="modal-close" id="modal-close" aria-label="Cerrar modal">&times;</button>
+      <img src="" alt="Producto Dulce Tentación" class="modal-image" id="modal-img">
+      <div class="modal-content">
+        <span class="modal-tag" id="modal-tag">Categoría</span>
+        <h3 class="modal-title" id="modal-title">Nombre del Producto</h3>
+        <div class="modal-price" id="modal-price">$0</div>
+        <p class="modal-desc" id="modal-desc">Descripción del producto...</p>
+        <div class="modal-ingredients" id="modal-ingredients">
+          <strong>Ingredientes:</strong> ...
+        </div>
+        <div class="modal-actions">
+          <div class="quantity-control">
+            <button class="qty-btn" id="qty-minus">-</button>
+            <span class="qty-number" id="qty-display">1</span>
+            <button class="qty-btn" id="qty-plus">+</button>
+          </div>
+          <button class="btn-primary" id="modal-add-cart" style="flex: 1;">
+            <i class="fa-solid fa-cart-plus"></i> Agregar al Pedido
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Carrito Drawer Slide-Over -->
+  <div class="cart-drawer-overlay" id="cart-overlay"></div>
+  <aside class="cart-drawer" id="cart-drawer">
+    <div class="cart-header">
+      <h3><i class="fa-solid fa-basket-shopping" style="color: var(--primary);"></i> Tu Pedido</h3>
+      <button class="cart-close" id="cart-close" aria-label="Cerrar carrito">&times;</button>
+    </div>
+
+    <div class="cart-body" id="cart-body">
+      <!-- Carga dinámica del carrito -->
+    </div>
+
+    <div class="cart-footer">
+      <div class="cart-summary-line">
+        <span>Subtotal</span>
+        <span id="cart-subtotal">$0</span>
+      </div>
+      <div class="cart-summary-line">
+        <span>Método de Entrega</span>
+        <span style="color: var(--primary); font-weight: 700;">domicilios solo para tiendas</span>
+      </div>
+      <div class="cart-summary-line total">
+        <span>Total</span>
+        <span id="cart-total">$0</span>
+      </div>
+
+      <button class="btn-whatsapp" id="btn-whatsapp">
+        <i class="fa-brands fa-whatsapp"></i> Realizar Pedido por WhatsApp
+      </button>
+    </div>
+  </aside>
+
+  <!-- Botones Flotantes de Redes Sociales -->
+  <div class="floating-socials">
+    <a href="https://www.facebook.com/share/19Ljv6xs4H/" class="floating-btn facebook" target="_blank" rel="noopener" aria-label="Facebook Dulce Tentación" title="Facebook: Dulce Tentación">
+      <i class="fa-brands fa-facebook-f"></i>
+    </a>
+    <a href="https://www.instagram.com/dulcetentacion1413" class="floating-btn instagram" target="_blank" rel="noopener" aria-label="Instagram @dulcetentacion1413" title="Instagram: @dulcetentacion1413">
+      <i class="fa-brands fa-instagram"></i>
+    </a>
+    <a href="https://wa.me/573214620314" class="floating-btn whatsapp" target="_blank" rel="noopener" aria-label="WhatsApp" title="WhatsApp Directo">
+      <i class="fa-brands fa-whatsapp"></i>
+    </a>
+  </div>
+
+  <!-- Script principal de la aplicación -->
+  <script src="app.js"></script>
+</body>
+</html>
